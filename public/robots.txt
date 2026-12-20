@@ -1,0 +1,30 @@
+# saifurrehman.cv robots.txt
+# Allow search engines AND AI search crawlers (Googlebot, OAI-SearchBot, PerplexityBot, Claude-SearchBot)
+# Block private admin dashboard and API endpoints
+
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://saifurrehman.cv/sitemap.xml

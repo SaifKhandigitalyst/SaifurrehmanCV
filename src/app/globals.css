@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #faf9f6;
+  --bg-surface: #ffffff;
+  --navy: #0b1f3a;
+  --navy-soft: #163154;
+  --violet: #614ce1;
+  --violet-dark: #4f3cc9;
+  --violet-tint: #f5f3ff;
+  --text-main: #111827;
+  --text-muted: #4b5563;
+  --border-hairline: #e2e8f0;
+  --whatsapp: #25d366;
+  --whatsapp-hover: #1ec85c;
+  --whatsapp-ink: #052e16;
+  --whatsapp-border: #16a34a;
+}
+
+@theme inline {
+  --color-background: var(--bg-page);
+  --color-foreground: var(--text-main);
+  --font-sans: var(--font-sans-ui), system-ui, -apple-system, sans-serif;
+  --font-heading: var(--font-serif-display), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: var(--font-sans-ui), system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+h1,
+h2 {
+  font-family: var(--font-serif-display), Georgia, serif;
+  color: var(--navy);
+  letter-spacing: -0.02em;
+}
+
+h3,
+h4 {
+  font-family: var(--font-sans-ui), system-ui, -apple-system, sans-serif;
+  color: var(--navy);
+  letter-spacing: -0.015em;
+}
+
+.fluid-h1 {
+  font-size: clamp(2.05rem, 1.4rem + 2.5vw, 3.35rem);
+  line-height: 1.12;
+  font-weight: 600;
+}
+
+.fluid-h2 {
+  font-size: clamp(1.55rem, 1.2rem + 1.35vw, 2.3rem);
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.fluid-h3 {
+  font-size: clamp(1.0625rem, 0.98rem + 0.4vw, 1.25rem);
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--violet);
+  outline-offset: 2px;
+}
