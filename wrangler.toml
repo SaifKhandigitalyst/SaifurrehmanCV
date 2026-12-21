@@ -4,6 +4,13 @@ pages_build_output_dir = "out"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "saifurrehman-cv-leads"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_name = "saifurrehman_cv_db"
+database_id = "b111b070-9921-4527-bb20-19f1d53a790e"
 migrations_dir = "migrations"
+
+
+
+
+
+
+
